@@ -1,0 +1,33 @@
+:root {
+  --bg-page: #FDFBF7;        /* Soft Whitish Cream */
+  --bg-card: #FFFFFF;        /* Pure Crisp White */
+  --bg-beige: #F4EDE1;       /* Warm Beige Accent */
+  --bg-pistachio: #E6EEDB;   /* Soft Pistachio */
+  --olive: #5E713A;          /* Refined Olive */
+  --olive-dark: #49592B;     /* Deep Olive Hover */
+  --brown: #4E3629;          /* Warm Rich Brown (No Black) */
+  --brown-muted: #7A6254;    /* Soft Brown Subtitle */
+  --border-soft: #E5DEC9;    /* Gentle Beige Border */
+  --danger-red: #B91C1C;     /* Alert & Risk Red */
+  --danger-bg: #FEE2E2;
+  --safe-green: #15803D;     /* Good Clause Green */
+  --safe-bg: #DCFCE7;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  background-color: var(--bg-page);
+  color: var(--brown);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, input, textarea, select {
+  font-family: "Times New Roman", Times, Georgia, serif;
+}
